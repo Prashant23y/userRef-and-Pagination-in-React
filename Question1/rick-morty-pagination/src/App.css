@@ -1,0 +1,24 @@
+.App {
+  text-align: center;
+  padding: 18px;
+}
+
+.character-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.character-card {
+  border: 3px solid white;
+  padding: 6px;
+  border-radius: 8px;
+  background-color: rgb(161, 189, 194);
+  box-shadow: 0 0 5px rgba(201, 196, 196, 0.1);
+}
+
+.character-card img {
+  width: 100%;
+  border-radius: 8px;
+}
